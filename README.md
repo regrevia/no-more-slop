@@ -139,4 +139,4 @@ Every rule here exists because something shipped that shouldn't have. Add a defe
 
 ## License
 
-MIT © 2026 谭懿铖 (Tan Yicheng)
+MIT © 2026 regrevia
